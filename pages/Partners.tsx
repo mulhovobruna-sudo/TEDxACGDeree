@@ -49,7 +49,7 @@ const Partners: React.FC = () => {
           Partners & <span className="text-primary italic">Sponsors</span>
         </h1>
         <p className="text-lg text-white/60 font-light max-w-2xl mx-auto leading-relaxed">
-          TEDx Deree ACG is made possible by organizations that believe in ideas worth spreading. Thank you for helping us go Beyond Horizons.
+          TEDx Deree ACG is made possible by organizations that believe in ideas worth spreading. Thank you for helping bring Chrysalis to life.
         </p>
       </div>
 
