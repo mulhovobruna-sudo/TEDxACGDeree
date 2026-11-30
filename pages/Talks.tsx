@@ -16,22 +16,23 @@ const Talks: React.FC = () => {
 
       {/* Talks by Year */}
       <section className="space-y-20">
-        {[
-          {
-            year: '2026',
-            label: 'Playlist',
-            embed: 'https://www.youtube.com/embed/videoseries?list=PLb5TNBStZTkg',
-          },
-          {
-            year: '2025',
-            label: 'Playlist',
-            embed: 'https://www.youtube.com/embed/videoseries?list=PLZzHe6dte_LE',
-          },
-          {
-            year: '2021',
-            label: 'Full Livestream',
-            embed: 'https://www.youtube.com/embed/VIDEO_ID_2021',
-          },
+      {[
+        {
+          year: '2026',
+          label: 'Playlist',
+          embed: 'https://www.youtube.com/embed/videoseries?list=PLb5TNBStZTkg',
+        },
+        {
+          year: '2025',
+          label: 'Playlist',
+          embed: 'https://www.youtube.com/embed/videoseries?list=PLZzHe6dte_LE',
+        },
+        {
+          year: '2021',
+          label: 'Full Livestream',
+          embed: 'https://www.youtube.com/embed/VIDEO_ID_2021',
+        },
+].map((item) => (
         ].map((item) => (
           <div key={item.year} className="grid lg:grid-cols-3 gap-8 items-start border-t border-white/10 pt-12">
             <div className="space-y-4">
