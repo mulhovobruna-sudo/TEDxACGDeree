@@ -2,6 +2,7 @@
 import React, { useState, useEffect } from 'react';
 import { CountdownTime } from '../types';
 import Contact from './Contact';
+import { Link } from 'react-router-dom';
 
 const Home: React.FC = () => {
   const calculateTimeLeft = (): CountdownTime => {
@@ -119,9 +120,9 @@ const Home: React.FC = () => {
               ))}
             </div>
             <div className="pt-4">
-              <button className="inline-flex items-center gap-2 text-primary font-bold uppercase tracking-widest hover:gap-4 transition-all">
+            <Link to="/about" className="inline-flex items-center gap-2 text-primary font-bold uppercase tracking-widest hover:gap-4 transition-all">
                 Learn More <span className="material-symbols-outlined">arrow_forward</span>
-              </button>
+              </Link>
             </div>
           </div>
         </div>
