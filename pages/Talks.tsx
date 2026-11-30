@@ -20,12 +20,12 @@ const Talks: React.FC = () => {
           {
             year: '2026',
             label: 'Playlist',
-            embed: 'https://youtube.com/playlist?list=PLb5TNBStZTkg&si=v8bF9r9sSvFYBipc',
+            embed: 'https://www.youtube.com/embed/videoseries?list=PLb5TNBStZTkg',
           },
           {
             year: '2025',
             label: 'Playlist',
-            embed: 'https://youtube.com/playlist?list=PLZzHe6dte_LE&si=FoBYaGYNQKeK6eTx',
+            embed: 'https://www.youtube.com/embed/videoseries?list=PLZzHe6dte_LE',
           },
           {
             year: '2021',
