@@ -37,11 +37,10 @@ const Home: React.FC = () => {
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/10 rounded-full blur-[120px] pointer-events-none"></div>
         <div className="relative z-10 max-w-5xl">
           <div className="inline-block px-4 py-1 border border-primary/50 text-primary text-xs uppercase tracking-[0.3em] mb-8 rounded-full bg-primary/5">
-            The Future is Now
+            Between Who We Were and Who We Become
           </div>
           <h1 className="text-6xl md:text-8xl lg:text-9xl font-bold uppercase tracking-tighter mb-6 leading-[0.9]">
-            Beyond <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-b from-white to-white/40">Horizons</span>
+            <span className="text-transparent bg-clip-text bg-gradient-to-b from-white to-white/40">Chrysalis</span>
           </h1>
           <div className="h-px bg-gradient-to-r from-transparent via-primary to-transparent w-full max-w-md mx-auto mb-8"></div>
           <p className="text-xl md:text-2xl font-light text-white/70 mb-10 tracking-wide">
@@ -64,7 +63,7 @@ const Home: React.FC = () => {
           <div className="flex flex-col items-center gap-12">
             <div className="text-center">
               <h2 className="text-primary text-sm font-bold uppercase tracking-[0.4em] mb-2">Countdown</h2>
-              <p className="text-3xl font-light tracking-tight">The Horizon Approaches</p>
+              <p className="text-3xl font-light tracking-tight">Something Is Taking Shape</p>
             </div>
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 w-full max-w-4xl">
               {[
@@ -98,16 +97,17 @@ const Home: React.FC = () => {
             <div className="absolute -bottom-10 -right-10 w-48 h-48 border border-primary/30 rounded-full animate-pulse pointer-events-none"></div>
           </div>
           <div className="flex flex-col gap-8">
-            <h3 className="text-4xl md:text-5xl font-bold uppercase tracking-tighter">
-              Exploring the <span className="text-primary italic">Unknown</span>
+           <h3 className="text-4xl md:text-5xl font-bold uppercase tracking-tighter">
+              The Shape <span className="text-primary italic">Between</span>
             </h3>
             <p className="text-lg text-white/60 font-light leading-relaxed">
-              Beyond Horizons is more than just a theme; it's a call to action. We are gathering visionaries, innovators, and disruptors to dismantle the boundaries of technology and human potential. Join us at TEDx Deree ACG on April 13, 2027, as we peer into the future of ideas that will reshape our universe.
+              A chrysalis looks like stillness, but inside it everything is coming apart and reassembling. Chrysalis looks at identity the same way: not as something fixed, but as a shape we hold for a while. This year we explore what happens before a change, in the uncertain space in between, and in the unfinished moment of emerging as someone new.
             </p>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {[
-                { icon: 'rocket_launch', title: 'Innovation', desc: 'Redefining what is possible through technology.' },
-                { icon: 'public', title: 'Discovery', desc: 'Uncovering hidden truths in our ecosystem.' }
+                { icon: 'fingerprint', title: 'Before', desc: 'The self we inherited, so familiar we never question it.' },
+                { icon: 'hourglass_top', title: 'In Between', desc: 'No name, no role, no witness. Falling apart is the work itself.' },
+                { icon: 'auto_awesome', title: 'After', desc: 'Unfinished and exposed, asking who it is that is asking.' }
               ].map((item, idx) => (
                 <div key={idx} className="flex items-start gap-4 p-4 rounded-lg bg-white/5 border border-white/10 hover:border-primary/50 transition-colors cursor-default">
                   <span className="material-symbols-outlined text-primary">{item.icon}</span>
