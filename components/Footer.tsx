@@ -17,7 +17,7 @@ const Footer: React.FC = () => {
               />
             </Link>
             <p className="text-white/40 text-sm max-w-xs text-center md:text-left uppercase tracking-widest leading-relaxed mt-2">
-              Exploring horizons through ideas worth spreading in the heart of Athens.
+              Exploring who we become when we change, in the heart of Athens.
             </p>
           </div>
           
