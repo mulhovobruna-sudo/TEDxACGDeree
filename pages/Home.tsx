@@ -6,7 +6,7 @@ import { Link } from 'react-router-dom';
 
 const Home: React.FC = () => {
   const calculateTimeLeft = (): CountdownTime => {
-    const eventDate = new Date('2027-04-13T09:00:00').getTime();
+    const eventDate = new Date('2027-04-03T09:00:00+03:00').getTime();
     const now = new Date().getTime();
     const difference = eventDate - now;
 
@@ -45,7 +45,7 @@ const Home: React.FC = () => {
           </h1>
           <div className="h-px bg-gradient-to-r from-transparent via-primary to-transparent w-full max-w-md mx-auto mb-8"></div>
           <p className="text-xl md:text-2xl font-light text-white/70 mb-10 tracking-wide">
-            April 13, 2027 | Deree ACG Campus
+            April 3, 2027 | Deree ACG Campus
           </p>
           <div className="flex justify-center items-center">
             <button className="w-full sm:w-auto min-w-[200px] border border-white/20 hover:border-white/50 bg-white/5 px-8 py-4 rounded-lg font-bold text-lg uppercase tracking-widest transition-all">
