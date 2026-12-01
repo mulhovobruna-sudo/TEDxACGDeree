@@ -95,7 +95,7 @@ const Partners: React.FC = () => {
           Interested in supporting TEDx Deree ACG? We'd love to hear from you.
         </p>
         <a
-          href="mailto:contact@tedxderee.com?subject=Partnership%20with%20TEDx%20Deree%20ACG"
+          href="mailto:tedx-finance@acg.edu?subject=Partnership%20with%20TEDx%20Deree%20ACG"
           className="inline-block bg-primary hover:bg-red-700 text-white px-8 py-4 rounded-lg font-bold uppercase tracking-widest transition-all glow-red"
         >
           Get in Touch
