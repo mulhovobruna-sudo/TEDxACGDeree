@@ -45,8 +45,8 @@ const Partners: React.FC = () => {
         <div className="inline-block px-4 py-1 border border-primary/50 text-primary text-xs uppercase tracking-[0.3em] mb-8 rounded-full bg-primary/5">
           Our Supporters
         </div>
-        <h1 className="text-5xl lg:text-7xl font-bold uppercase tracking-tighter mb-6">
-          Partners & <span className="text-primary italic">Sponsors</span>
+         <h1 className="text-5xl lg:text-7xl font-bold uppercase tracking-tighter mb-6">
+          Partners<span className="text-primary italic">.</span>
         </h1>
         <p className="text-lg text-white/60 font-light max-w-2xl mx-auto leading-relaxed">
           TEDx Deree ACG is made possible by organizations that believe in ideas worth spreading. Thank you for helping bring Chrysalis to life.
@@ -84,7 +84,7 @@ const Partners: React.FC = () => {
             <span className="material-symbols-outlined text-primary text-3xl">help</span>
           </div>
           <h3 className="text-lg font-bold text-slate-500 uppercase tracking-widest">More Soon</h3>
-          <p className="text-slate-600 text-sm mt-2">Our partners and sponsors will be announced soon.</p>
+          <p className="text-slate-600 text-sm mt-2">Our partners will be announced soon.</p>
         </div>
       )}
 
