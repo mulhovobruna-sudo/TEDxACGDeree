@@ -32,8 +32,7 @@ const Talks: React.FC = () => {
           label: 'Full Livestream',
           embed: 'https://www.youtube.com/embed/VIDEO_ID_2021',
         },
-].map((item) => (
-        ].map((item) => (
+      ].map((item) => (
           <div key={item.year} className="grid lg:grid-cols-3 gap-8 items-start border-t border-white/10 pt-12">
             <div className="space-y-4">
               <span className="block text-6xl md:text-7xl font-black tracking-tighter text-primary">{item.year}</span>
